@@ -425,12 +425,43 @@ h1 {
   margin: 0; }
 
 /* line 24, site.css.scss */
+.sites {
+  list-style: none;
+  margin: 2em auto;
+  max-width: 26em;
+  padding: 0 1em; }
+  /* line 30, site.css.scss */
+  .sites li {
+    margin: 0 0 1em; }
+  /* line 34, site.css.scss */
+  .sites a {
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid white;
+    border-radius: 3px;
+    color: #4a3b12;
+    display: block;
+    padding: 1em;
+    text-decoration: none;
+    transition: background 0.15s linear; }
+    /* line 43, site.css.scss */
+    .sites a:hover, .sites a:focus {
+      background: rgba(255, 255, 255, 0.8); }
+  /* line 49, site.css.scss */
+  .sites .site-name {
+    display: block;
+    font-size: 1.3em; }
+  /* line 54, site.css.scss */
+  .sites .site-description {
+    display: block;
+    margin-top: 0.3em; }
+
+/* line 60, site.css.scss */
 .doc {
   margin: 3em 0;
   font-family: "Lato", "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 1.1em;
   font-weight: 300; }
-  /* line 30, site.css.scss */
+  /* line 66, site.css.scss */
   .doc a {
     border: 1px solid white;
     border-radius: 3px;
@@ -438,13 +469,13 @@ h1 {
     color: white;
     text-decoration: none;
     transition: color 0.1s linear; }
-    /* line 37, site.css.scss */
+    /* line 73, site.css.scss */
     .doc a:hover {
       background: rgba(0, 0, 0, 0.2);
       color: white;
       transition: all 0.15s linear; }
 
-/* line 45, site.css.scss */
+/* line 81, site.css.scss */
 .welcome {
   -webkit-animation-name: welcome;
   -webkit-animation-duration: .9s; }
